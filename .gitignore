@@ -6,13 +6,13 @@
 # See: https://github.com/github/gitignore/tree/main/Global
 #
 .utmp/
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]ser[Ss]ettings/
+Marta_Monzon_PR02/[Ll]ibrary/
+Marta_Monzon_PR02/[Tt]emp/
+Marta_Monzon_PR02/[Oo]bj/
+Marta_Monzon_PR02/[Bb]uild/
+Marta_Monzon_PR02/[Bb]uilds/
+Marta_Monzon_PR02/[Ll]ogs/
+Marta_Monzon_PR02/[Uu]ser[Ss]ettings/
 *.log
 
 # Memory Profiler generated files
